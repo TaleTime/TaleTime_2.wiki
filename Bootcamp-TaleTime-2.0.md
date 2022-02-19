@@ -110,6 +110,3 @@ Die Community rund um Flutter hat allerdings auch einige sehr gute Packages entw
 - Schaut euch diesen Talk zu [pragmatic state management](https://www.youtube.com/watch?v=d_m5csmrf7I) in Flutter an.
 - Folgt dem [Flutter Bloc Tutorial](https://www.youtube.com/watch?v=THCkkQ-V1-8) von Flutterly.
 
-## FireBase Basics
-
-TODO
