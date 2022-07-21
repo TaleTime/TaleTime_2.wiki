@@ -7,7 +7,7 @@ Willkommen bei der Taletime
 
 ## Anmeldung
 
-mit Email und Password kann man anmelden , wenn User das Password vergessen kann durch die Funktion Password vergessen das Password zurücksetzen 
+mit Email und Password kann User sich anmelden , wenn User das Password vergessen kann durch die Funktion Password vergessen das Password zurücksetzen 
 
 ![login_page](https://user-images.githubusercontent.com/102514175/180185910-b094b829-a285-4e43-ae04-70ff68439bdf.PNG)
 
