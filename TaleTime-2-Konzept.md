@@ -1,36 +1,41 @@
 ## Willkommensseite
 
-Willkommen bei der Taletime  
+Startseite der App, wenn man noch nicht eingeloggt ist. Der Nutzer hat hier die Möglichkeit sich anzumelden oder zu registrieren.
 
 ![welcome_page](https://user-images.githubusercontent.com/102514175/180184130-bdfb16b9-c1aa-4592-b82d-829ea1b0d683.PNG)
 
 
 ## Anmeldung
 
-mit Email und Password kann User sich anmelden , wenn User das Password vergessen kann durch die Funktion Password vergessen das Password zurücksetzen 
+- Der Nutzer kann sich mit seiner Email und seinem Passwort anmelden. 
+- Falls dieser sein Passwort vergessen hat kann er es mithilfe seiner Email-Adresse zurücksetzen. 
+- Wenn er noch keinen Account hat kann er zur Registrierungsseite weitergeleitet werden
 
 ![login_page](https://user-images.githubusercontent.com/102514175/180185910-b094b829-a285-4e43-ae04-70ff68439bdf.PNG)
 
 
 ## Registrierung
 
-
+- Der Nutzer kann sich mit einem Benutzernamen, seiner Email-Adresse und einem Passwort registrieren
+- Wenn er bereits einen Account hat kann er zur Anmeldungsseite weitergeleitet werden
 
 ![register_page](https://user-images.githubusercontent.com/102514175/180186364-aacc1e17-d709-40b6-a5fc-b8f1ecf0e10b.PNG)
 
 
 ## Profilauswahl
 
+- Der Nutzer hat die Möglichkeit mehrere Profile anzulegen, sie zu bearbeiten und auch zu löschen.
+- Bei der Erstellung eines Profils muss der Nutzer angeben, ob das Profil ein Erzähler oder Hörer ist
 
 
 ![profiles_page](https://user-images.githubusercontent.com/102514175/180188962-7792fbbc-fa32-4959-836f-a1f12ac39732.PNG)
 
 ## Hauptseite
-Hauptseite  für Sprecher/Hörer je nach dem was User die App nutzen  will
-
+Die Hauptseite ist unterschiedlich für Erzähler/Hörer je nachdem was der Nutzer des Profils in der App machen möchte
+--> Unterschiedliche Funktionen z.B. kann der Erzähler Geschichten aufnehmen und hochladen, der Hörer kann dies allerdings nicht tun
 
 ### Hauptseite Sprecher
-Ansicht der Sprecher . der User kann die Geschichte aufnehmen/speichern/hochladen
+
 
 
 ![mockup_speaker_mainpage](https://user-images.githubusercontent.com/102514175/180190300-53aacf1c-ce61-4b93-bc8c-1094b40f1b09.PNG)
