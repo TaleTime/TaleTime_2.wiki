@@ -35,9 +35,11 @@ Die Hauptseite ist unterschiedlich für Erzähler/Hörer je nachdem was der Nutz
 
 --> Unterschiedliche Funktionen z.B. kann der Erzähler Geschichten aufnehmen und hochladen, der Hörer kann dies allerdings nicht tun
 
-### Hauptseite Sprecher
+### Hauptseite Erzähler
 
-
+- Der Erzähler kann hier nach einer von seinen gespeicherten/hochgeladenen Geschichte suchen
+- Er hat eine Liste seiner kürzlich aufgenommenen Geschichten
+- Eine Liste aus all seinen aufgenommenen Geschichten 
 
 ![mockup_speaker_mainpage](https://user-images.githubusercontent.com/102514175/180190300-53aacf1c-ce61-4b93-bc8c-1094b40f1b09.PNG)
 
