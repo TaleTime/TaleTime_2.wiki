@@ -43,3 +43,9 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ![mockup_listener_mainpage](https://user-images.githubusercontent.com/102514175/180189929-510a89dd-d454-41de-ada1-a39b22d2059b.PNG)
 
+#### Geschichte abspielen
+
+Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+
+![listener_play_story](https://user-images.githubusercontent.com/102514175/180190790-aaea0068-c445-4298-9ff7-b295d0ac9f5b.PNG)
+
