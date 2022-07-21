@@ -23,7 +23,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
 
-![profiles_page](https://user-images.githubusercontent.com/102514175/180188206-36f7e2e1-2983-43e5-acfd-fb9e7bf5c26e.PNG)
+![profiles_page](https://user-images.githubusercontent.com/102514175/180188962-7792fbbc-fa32-4959-836f-a1f12ac39732.PNG)
 
 ## Hauptseite
 
