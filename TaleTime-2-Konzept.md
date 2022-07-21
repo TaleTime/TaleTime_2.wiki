@@ -60,3 +60,8 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 ![listener_play_story](https://user-images.githubusercontent.com/102514175/180190790-aaea0068-c445-4298-9ff7-b295d0ac9f5b.PNG)
 
+
+#### Favoriten
+
+![favorites_page](https://user-images.githubusercontent.com/102514175/180193496-8645c4ba-0057-41b8-98b5-fa2a732c1cc4.PNG)
+
