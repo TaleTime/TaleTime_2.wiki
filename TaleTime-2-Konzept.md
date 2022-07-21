@@ -42,14 +42,14 @@ Sprecher nehmt Geschichte in der  Schnitten oder vollständig auf
 ![record-story-page](https://user-images.githubusercontent.com/102514175/180192740-d8cd5e50-7bda-4203-bb7e-d94345c6070e.PNG)
 
 ##### Geschichte speichern/hochladen
-die Funktion hilft dem Sprecher die aufgenommene Geschichte zuerst Speichern dann Hochladen 
+die Funktion hilft dem Sprecher die aufgenommene Geschichte zuerst zu speichern dann zu hochladen 
 
 
 ![upload_story](https://user-images.githubusercontent.com/102514175/180193090-d4d02ab0-b3c4-47e6-9410-f9e48336296b.PNG)
 
 
 ### Hauptseite Hörer
-Ansicht Hörer . Hörer kann die Geschichte  Hören 
+Ansicht Hörer . Hörer kann die Geschichte  hören 
 
 
 ![mockup_listener_mainpage](https://user-images.githubusercontent.com/102514175/180189929-510a89dd-d454-41de-ada1-a39b22d2059b.PNG)
