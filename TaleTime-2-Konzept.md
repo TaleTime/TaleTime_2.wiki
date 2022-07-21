@@ -32,6 +32,7 @@ Startseite der App, wenn man noch nicht eingeloggt ist. Der Nutzer hat hier die 
 
 ## Hauptseite
 Die Hauptseite ist unterschiedlich für Erzähler/Hörer je nachdem was der Nutzer des Profils in der App machen möchte
+
 --> Unterschiedliche Funktionen z.B. kann der Erzähler Geschichten aufnehmen und hochladen, der Hörer kann dies allerdings nicht tun
 
 ### Hauptseite Sprecher
@@ -47,26 +48,35 @@ Sprecher nehmt Geschichte in der  Schnitten oder vollständig auf
 ![record-story-page](https://user-images.githubusercontent.com/102514175/180192740-d8cd5e50-7bda-4203-bb7e-d94345c6070e.PNG)
 
 ##### Geschichte speichern/hochladen
-die Funktion hilft dem Sprecher die aufgenommene Geschichte zuerst zu speichern dann zu hochladen 
+
 
 
 ![upload_story](https://user-images.githubusercontent.com/102514175/180193090-d4d02ab0-b3c4-47e6-9410-f9e48336296b.PNG)
 
 
 ### Hauptseite Hörer
-Ansicht Hörer . Hörer kann die Geschichte  hören 
+
 
 
 ![mockup_listener_mainpage](https://user-images.githubusercontent.com/102514175/180189929-510a89dd-d454-41de-ada1-a39b22d2059b.PNG)
 
 #### Geschichte abspielen
 
-die Funktion hilft den Hörer die Geschichte in Schnitten oder vollständig zu hören
+Der Hörer kann eine ausgewählte Geschichte abspielen und hat hier mehrere Funktionen zur Verfügung:
+- Lautstärke ändern
+- Geschichte anhalten/wiedergeben
+- Geschichte wiederholen
+- Vor-und Zurückspulen
+- als Favorit speichern
+Eine Geschichte kann außerdem aus mehreren Teilen bestehen und wird wenn ein Teil beendet ist automatisch zum nächsten springen
 
 ![listener_play_story](https://user-images.githubusercontent.com/102514175/180190790-aaea0068-c445-4298-9ff7-b295d0ac9f5b.PNG)
 
 
 #### Favoriten
 
+- Als Hörer hat man hier die Möglichkeit sich alle Geschichten anzusehen, die man als Favorit gespeichert hat
+- Es besteht auch die Möglichkeit nach gespeicherten Geschichten zu suchen und diese aus der Liste zu entfernen
+
 ![favorites_page](https://user-images.githubusercontent.com/102514175/180193496-8645c4ba-0057-41b8-98b5-fa2a732c1cc4.PNG)
-der Hörer hat mit der Funktion den Wahl eine Geschichte als Favorite zu speichern 
+
