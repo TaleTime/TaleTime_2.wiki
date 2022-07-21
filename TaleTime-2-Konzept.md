@@ -43,20 +43,25 @@ Die Hauptseite ist unterschiedlich für Erzähler/Hörer je nachdem was der Nutz
 
 #### Geschichte aufnehmen
   
-Sprecher nehmt Geschichte in der  Schnitten oder vollständig auf
+- Der Erzähler kann seine Geschichte in mehreren Teilen aufnehmen oder an einem Stück
+- Er hat auch die Möglichkeit die Reihenfolge der Teile zu ändern oder einen bestimmten Teil zu löschen
+- Sobald der Erzähler eine Geschichte fertig aufgenommen hat kann er diese auf der nächsten Seite speichern (als mp3) oder hochladen 
 
 ![record-story-page](https://user-images.githubusercontent.com/102514175/180192740-d8cd5e50-7bda-4203-bb7e-d94345c6070e.PNG)
 
 ##### Geschichte speichern/hochladen
 
-
+- Nachdem der Erzähler die einzelnen Teile der Geschichte aufgenommen hat hat er jetzt die Möglichkeit seiner Geschichte einen Titel und mehrere Tags zu geben
+- Die Geschichte kann nun gespeichert (als mp3) oder hochgeladen werden
 
 ![upload_story](https://user-images.githubusercontent.com/102514175/180193090-d4d02ab0-b3c4-47e6-9410-f9e48336296b.PNG)
 
 
 ### Hauptseite Hörer
 
-
+- Der Hörer kann hier nach Geschichten suchen (Titel/Autor/Tags)
+- Er hat eine Liste seiner kürzlich angehörten Geschichten
+- Eine Liste aus einigen seiner gespeicherten Geschichten (Favoriten)
 
 ![mockup_listener_mainpage](https://user-images.githubusercontent.com/102514175/180189929-510a89dd-d454-41de-ada1-a39b22d2059b.PNG)
 
