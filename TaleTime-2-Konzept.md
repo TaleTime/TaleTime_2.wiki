@@ -87,3 +87,6 @@ Eine Geschichte kann außerdem aus mehreren Teilen bestehen und wird wenn ein Te
 
 ![favorites_page](https://user-images.githubusercontent.com/102514175/180193496-8645c4ba-0057-41b8-98b5-fa2a732c1cc4.PNG)
 
+#### Geschichten
+
+https://www.online-kurzgeschichten.de/kindergeschichten/
